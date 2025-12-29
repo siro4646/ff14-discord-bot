@@ -1,0 +1,22 @@
+﻿# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== Node =====
+node_modules/
+**/node_modules/
+
+# ===== Env =====
+.env
+**/.env
+
+# ===== Runtime data =====
+data/
+**/data/
+
+# ===== Build / Logs =====
+dist/
+npm-debug.log*
+
+# ===== OS =====
+.DS_Store

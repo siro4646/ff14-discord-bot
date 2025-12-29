@@ -1,0 +1,7 @@
+{
+  "name": "eorzea-utils",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": "./index.js",
+  "main": "index.js"
+}
